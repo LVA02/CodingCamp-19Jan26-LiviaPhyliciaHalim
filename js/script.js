@@ -31,15 +31,21 @@ function renderTodos() {
     todoList.forEach((todo, _) => {
         todoListElement.innerHTML += `
         <li>
-            <p>${todo.Task} - Date: ${todo.Date}</p>
+            <p>${todo.Task} - Due: ${todo.Date}</p>
             <hr/>
         </li>`;
     });
 }
 
-function filterTodo() { 
-    const today = new Date().toISOString().split('T')[0];
-    const filteredTodos = todoList.filter(todo => todo.Date === today);
+
+
+function filterthismonthTodo() { 
+    const now = new Date();
+    const month = now.getMonth() + 1;
+    const filteredTodos = todoList.filter(todo => {
+        const todoDate = new Date(todo.Date);
+        return (todoDate.getMonth() + 1 === month);
+    });
     renderTodos(filteredTodos);
 }
 
@@ -49,7 +55,7 @@ function renderTodos(todos = todoList) {
     todos.forEach((todo, _) => {
         todoListElement.innerHTML += `
         <li>
-            <p>${todo.Task} - Date: ${todo.Date}</p>
+            <p>${todo.Task} - Due: ${todo.Date}</p>
             <hr/>
         </li>`;
     });
