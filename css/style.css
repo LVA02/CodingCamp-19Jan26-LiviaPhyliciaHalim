@@ -1,6 +1,40 @@
+header {
+    text-align: center;
+    color: #24642e;
+}
+
 body {
     justify-items: center;
     height: 100vh;
     align-content: center;
     background-color: rgb(174, 218, 174);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    color: #025113;
+}  
+button {
+    margin-top: 10px;
+    margin-right: 5px;
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #6c9f74;
+    margin: 5px 0;
+}
+
+footer {
+    text-align: center;
+    color: #24642e;
+    margin-top: 20px;
 }

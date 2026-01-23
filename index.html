@@ -9,7 +9,7 @@
 
     <body>
         <header>
-            <h1>Todo-List</h1>
+            <h1>Todo-List ~Livia</h1>
         </header>
 
         <main>
@@ -19,14 +19,31 @@
 
                     <input type="date" id="todo-date" placeholder="When is it due?">
                 </form>
+                
+                <button onclick="addTodo()" type="button">Add to the list</button>
+            </section>
+
+            <section>
                 <br>
-                <button type="button">Add to the list</button>
-                <br>
-                <button type="reset">Clear</button>
+                <button onclick="deleteAllTodo()">Clear</button>
+                <button onclick="filterTodo()">Filter what to do today</button>
+                <button onclick="unfilterTodo()">Unfilter</button>
+            </section>
+
+            <section>
+                <header>
+                    <h2>List you need to do:</h2>
+                </header>
+
+                <ul id="todo-list">
+                    <li>Nothing to do</li>
+                </ul>
             </section>
         </main>
 
-        <footer></footer>
+        <footer>
+            <p>2026 Todo-List Livia</p>
+        </footer>
         <script src="js/script.js"></script>
     </body>
 </html>
